@@ -1,0 +1,8 @@
+task_id,team,task_title,created_at,assigned_to,status,priority,est_hours,actual_hours,tags
+1,Marketing,Write blog post,2025-10-20,Anita,Completed,Medium,3,2,content
+2,Marketing,Design banner,2025-10-21,Raj,Completed,High,2,2,design
+3,Analytics,Data pipeline fix,2025-10-22,Sana,In Progress,High,5,3,infra
+4,Sales,Lead follow-up,2025-10-21,Akash,Pending,Medium,1,0,leads
+5,Marketing,Content approval,2025-10-22,Anita,Pending,High,1,0,approval
+6,Analytics,Weekly report,2025-10-23,Sana,Completed,Low,2,1,report
+7,Sales,Pricing doc,2025-10-20,Neha,In Progress,Medium,3,1.5,docs
